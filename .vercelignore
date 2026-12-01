@@ -1,0 +1,8 @@
+Website-content/
+media-src/
+.venv/
+__pycache__/
+scripts/
+*.pyc
+.DS_Store
+Thumbs.db

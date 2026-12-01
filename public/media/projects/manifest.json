@@ -1,0 +1,299 @@
+[
+  {
+    "slug": "airpod-product-animation",
+    "title": "Airpod Product Animation",
+    "source": "airpod product animation v2.mp4",
+    "duration": 11.75,
+    "width": 1600,
+    "height": 1600,
+    "aspect": 1.0,
+    "tile": {
+      "src": "/media/projects/airpod-product-animation/tile.mp4",
+      "width": 1280,
+      "height": 1280,
+      "bytes": 1213174
+    },
+    "full": {
+      "src": "/media/projects/airpod-product-animation/full.mp4",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 1321354
+    },
+    "poster": {
+      "src": "/media/projects/airpod-product-animation/poster.webp",
+      "width": 1280,
+      "height": 1280,
+      "bytes": 28068
+    }
+  },
+  {
+    "slug": "apple-watch-ultra-2",
+    "title": "Apple Watch Ultra 2",
+    "source": "Apple Watch Ultra 2 v2.mp4",
+    "duration": 17.58,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/apple-watch-ultra-2/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1733158
+    },
+    "full": {
+      "src": "/media/projects/apple-watch-ultra-2/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 2087918
+    },
+    "poster": {
+      "src": "/media/projects/apple-watch-ultra-2/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 16604
+    }
+  },
+  {
+    "slug": "chair-animation",
+    "title": "Chair Animation",
+    "source": "chair animation.mp4",
+    "duration": 18.08,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/chair-animation/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 2498140
+    },
+    "full": {
+      "src": "/media/projects/chair-animation/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 2736335
+    },
+    "poster": {
+      "src": "/media/projects/chair-animation/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 14506
+    }
+  },
+  {
+    "slug": "energy-drink",
+    "title": "Energy Drink",
+    "source": "energy drink 1_YT.mp4",
+    "duration": 9.78,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/energy-drink/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 2972564
+    },
+    "full": {
+      "src": "/media/projects/energy-drink/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 3297452
+    },
+    "poster": {
+      "src": "/media/projects/energy-drink/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 28954
+    }
+  },
+  {
+    "slug": "lens",
+    "title": "Lens",
+    "source": "lens v2.mp4",
+    "duration": 9.01,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/lens/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1029025
+    },
+    "full": {
+      "src": "/media/projects/lens/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 1137841
+    },
+    "poster": {
+      "src": "/media/projects/lens/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 23748
+    }
+  },
+  {
+    "slug": "mechnical-pencil",
+    "title": "Mechnical Pencil",
+    "source": "mechnical Pencil.mp4",
+    "duration": 18.75,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/mechnical-pencil/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1683092
+    },
+    "full": {
+      "src": "/media/projects/mechnical-pencil/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 1867285
+    },
+    "poster": {
+      "src": "/media/projects/mechnical-pencil/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 26176
+    }
+  },
+  {
+    "slug": "perfume",
+    "title": "Perfume",
+    "source": "perfume 1_YT.mp4",
+    "duration": 16.68,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/perfume/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1837801
+    },
+    "full": {
+      "src": "/media/projects/perfume/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 2043249
+    },
+    "poster": {
+      "src": "/media/projects/perfume/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 20878
+    }
+  },
+  {
+    "slug": "porsche-911-carrera",
+    "title": "Porsche 911 Carrera",
+    "source": "Porsche 911 Carrera 45_YT.mp4",
+    "duration": 9.84,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/porsche-911-carrera/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 954478
+    },
+    "full": {
+      "src": "/media/projects/porsche-911-carrera/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 1082581
+    },
+    "poster": {
+      "src": "/media/projects/porsche-911-carrera/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 21364
+    }
+  },
+  {
+    "slug": "rtx-3080",
+    "title": "RTX 3080",
+    "source": "RTX 3080 v3.mp4",
+    "duration": 17.95,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/rtx-3080/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 2382752
+    },
+    "full": {
+      "src": "/media/projects/rtx-3080/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 2702159
+    },
+    "poster": {
+      "src": "/media/projects/rtx-3080/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 16298
+    }
+  },
+  {
+    "slug": "scooter",
+    "title": "Scooter",
+    "source": "scooter.mp4",
+    "duration": 12.5,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.7778,
+    "tile": {
+      "src": "/media/projects/scooter/tile.mp4",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1377256
+    },
+    "full": {
+      "src": "/media/projects/scooter/full.mp4",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 4222883
+    },
+    "poster": {
+      "src": "/media/projects/scooter/poster.webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 27304
+    }
+  },
+  {
+    "slug": "screws",
+    "title": "Screws",
+    "source": "screws.mp4",
+    "duration": 8.0,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "tile": {
+      "src": "/media/projects/screws/tile.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 3518662
+    },
+    "full": {
+      "src": "/media/projects/screws/full.mp4",
+      "width": 608,
+      "height": 1080,
+      "bytes": 3834085
+    },
+    "poster": {
+      "src": "/media/projects/screws/poster.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 24712
+    }
+  }
+]

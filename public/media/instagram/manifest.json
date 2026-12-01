@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bike",
+    "label": "Bike",
+    "image": "/media/instagram/bike.webp",
+    "width": 1080,
+    "height": 675,
+    "url": null
+  },
+  {
+    "slug": "car-artwork",
+    "label": "Car Artwork",
+    "image": "/media/instagram/car-artwork.webp",
+    "width": 1080,
+    "height": 1080,
+    "url": null
+  },
+  {
+    "slug": "creature",
+    "label": "Creature",
+    "image": "/media/instagram/creature.webp",
+    "width": 1080,
+    "height": 911,
+    "url": null
+  },
+  {
+    "slug": "drifting-car",
+    "label": "Drifting Car",
+    "image": "/media/instagram/drifting-car.webp",
+    "width": 1080,
+    "height": 761,
+    "url": null
+  },
+  {
+    "slug": "lego-jeep",
+    "label": "Lego Jeep",
+    "image": "/media/instagram/lego-jeep.webp",
+    "width": 1080,
+    "height": 675,
+    "url": null
+  }
+]
