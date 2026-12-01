@@ -15,15 +15,6 @@ const archivo = localFont({
   preload: true,
 });
 
-const wordmark = localFont({
-  src: "./fonts/archivo-wordmark.woff2",
-  variable: "--font-wordmark",
-  weight: "600",
-  display: "swap",
-  fallback: ["Arial Narrow", "Helvetica Neue", "Arial", "sans-serif"],
-  preload: false,
-});
-
 const instrument = localFont({
   src: "./fonts/instrument-sans.woff2",
   variable: "--font-instrument",
@@ -75,7 +66,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${wordmark.variable} ${instrument.variable}`}>
+    <html lang="en" className={`${archivo.variable} ${instrument.variable}`}>
       <body>
         <a href="#main" className="skip-link">
           Skip to content

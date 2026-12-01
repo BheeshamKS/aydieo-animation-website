@@ -52,7 +52,9 @@
     line-height: 1.62;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    overflow-x: hidden;
+    /* clip, not hidden: it trims stray horizontal overflow without turning the
+       body into a scroll container, which would break position: sticky. */
+    overflow-x: clip;
   }
 
   h1,
@@ -152,22 +154,15 @@
     font-weight: 500;
   }
 
-  /* Brand text: a plain, condensed cut so it reads tall rather than wide. */
-  .wordmark {
-    font-family: var(--font-wordmark), var(--font-display);
-    font-weight: 600;
-    letter-spacing: 0.008em;
-  }
-
-  .display-xl {
+  /* Hero headline: three stacked lines held to the left of the frame, so the
+     showreel stays visible beside them. */
+  .hero-headline {
     font-family: var(--font-display);
     font-weight: 800;
     text-transform: uppercase;
-    line-height: 0.84;
+    line-height: 0.82;
     letter-spacing: -0.03em;
-    /* Sized to sit on one line from ~768px up, so the headline stops covering
-       half the showreel. It still wraps on phones. */
-    font-size: clamp(2.2rem, 5.5vw, 6.4rem);
+    font-size: clamp(2.85rem, 14.5vw, 7.4rem);
   }
 
   .display-lg {

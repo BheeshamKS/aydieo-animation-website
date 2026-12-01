@@ -7,7 +7,7 @@ export default function SiteFooter({ email, instagramUrl }: { email: string; ins
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <a
             href="#top"
-            className="wordmark text-[clamp(2.1rem,4.9vw,4.2rem)] leading-none text-ink transition-colors duration-300 hover:text-brass"
+            className="font-display text-[clamp(2.2rem,5.2vw,4.6rem)] font-extrabold leading-none tracking-[-0.03em] text-ink transition-colors duration-300 hover:text-brass"
           >
             {site.name}
           </a>

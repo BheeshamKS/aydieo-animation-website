@@ -19,7 +19,6 @@ export const site = {
   ] satisfies NavItem[],
 
   hero: {
-    tag: "AVAILABLE WORLDWIDE.",
     headline: "SKETCH. SHAPE. ANIMATE.",
     sub: "Character pieces. Visual experiments. Fully imagined worlds. Animation made for entertainment, advertising and everything in between.",
     scrollLabel: "Scroll to work",

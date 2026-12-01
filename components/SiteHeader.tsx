@@ -50,7 +50,7 @@ export default function SiteHeader() {
       <div className="shell flex h-(--header) items-center justify-between gap-6">
         <a
           href="#top"
-          className="wordmark text-[0.92rem] leading-none whitespace-nowrap text-ink transition-colors duration-300 hover:text-brass sm:text-[1.15rem]"
+          className="font-display text-[1.15rem] font-bold leading-none tracking-[-0.02em] whitespace-nowrap text-ink transition-colors duration-300 hover:text-brass sm:text-[1.5rem]"
           aria-label={`${site.name} — back to top`}
         >
           {site.name}

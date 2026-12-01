@@ -1,16 +1,18 @@
 import ContactForm from "@/components/ContactForm";
-import ParallaxMedia from "@/components/motion/ParallaxMedia";
+import StickyArtwork from "@/components/motion/StickyArtwork";
 import { site } from "@/content/site";
 
 const contact = site.contact;
 
 export default function Contact({ email, artwork }: { email: string; artwork: string }) {
   return (
-    <section id="contact" className="relative isolate overflow-hidden border-t border-line-soft">
-      <ParallaxMedia src={artwork} />
+    <section id="contact" className="relative isolate overflow-clip border-t border-line-soft">
+      <StickyArtwork src={artwork} />
 
-      <div className="shell relative z-10 py-24 sm:py-32 lg:py-40">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
+      {/* Pulled up over the sticky plate: the artwork holds still while this
+          block — the only thing that moves — scrolls across it. */}
+      <div className="shell relative z-10 -mt-[100svh] flex min-h-[100svh] items-center py-24 sm:py-32 lg:min-h-[135svh] lg:py-40">
+        <div className="grid w-full gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
             <p className="text-[0.72rem] font-medium tracking-[0.18em] text-brass">{contact.eyebrow}</p>
             <h2 className="mt-6 max-w-[14ch] font-display text-[clamp(2.7rem,7.4vw,7.6rem)] leading-[0.85] font-extrabold tracking-[-0.03em] uppercase">
