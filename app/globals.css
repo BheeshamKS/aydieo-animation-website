@@ -259,6 +259,19 @@
     color: #080706;
   }
 
+  /* Work mosaic: the columns only decide how wide a tile is — a portrait clip
+     takes one column, a landscape clip three — and every tile keeps the shape of
+     its own video. WorkGrid packs them up into the first free spot, so the field
+     has no holes, the same gap on every side, and a slightly uneven bottom. */
+  .mosaic-field {
+    position: relative;
+  }
+  .mosaic-tile {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
   .project-tile {
     position: relative;
     display: block;

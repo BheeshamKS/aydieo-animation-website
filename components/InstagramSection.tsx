@@ -28,9 +28,9 @@ export default function InstagramSection({ posts, profileUrl }: Props) {
       </div>
 
       {posts.length ? (
-        <ul className="mt-8 flex snap-x snap-mandatory gap-2 overflow-x-auto px-(--gutter) pb-3 sm:mt-10 lg:grid lg:grid-cols-5 lg:overflow-visible">
+        <ul className="mt-8 grid grid-cols-3 gap-2 px-(--gutter) sm:mt-10 sm:gap-3">
           {posts.map((post) => (
-            <li key={post.slug} className="w-[68vw] shrink-0 snap-start sm:w-[38vw] lg:w-auto">
+            <li key={post.slug}>
               <a
                 href={post.url}
                 target="_blank"

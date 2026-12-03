@@ -29,9 +29,9 @@ export const projectOrder: string[] = [
   "scooter",
   "chair-animation",
   "lens",
-  "apple-watch-ultra-2",
-  "porsche-911-carrera",
   "airpod-product-animation",
+  "porsche-911-carrera",
+  "apple-watch-ultra-2",
   "screws",
   "energy-drink",
   // Everything the owner did not name keeps its previous relative order.
