@@ -26,6 +26,7 @@ Visible index numbers `01`–`11` are generated from the project order.
 
 ## Placeholders that need the owner's input
 
+- **Footer contact, socials and location.** All of these live in `content/footer.ts`, each marked with a TODO. A value left empty shows a "Placeholder" tag and is not a link; filling it in makes the link work with no component change. `lib/settings.ts` reads the email and the Instagram URL from the same file, so the Contact section and the Instagram strip follow it too (an empty Instagram value leaves the strip heading unlinked).
 - **Instagram handle / URL.** `NEXT_PUBLIC_INSTAGRAM_URL` defaults to `https://www.instagram.com/`. There is no studio account yet, so the section label ("Instagram"), every tile and the footer link point at that generic URL. Replace it once the account exists. Per-post links can be added in `content/instagram.ts`.
 - **Instagram post labels** ("Drifting Car", "Bike", "Car Artwork", "Creature", "Lego Jeep") are humanised from the folder names and used as link labels and alt text.
 - **Domain.** `NEXT_PUBLIC_SITE_URL` defaults to `https://aydieo.com` for canonical/OG/sitemap URLs. Confirm the real domain at launch.

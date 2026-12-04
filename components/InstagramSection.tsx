@@ -11,14 +11,19 @@ export default function InstagramSection({ posts, profileUrl }: Props) {
     <section aria-labelledby="instagram-label" className="relative border-t border-line-soft py-20 sm:py-24">
       <div className="shell flex flex-wrap items-end justify-between gap-4">
         <h2 id="instagram-label" className="display-md text-ink">
-          <a
-            href={profileUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-underline transition-colors duration-300 hover:text-brass"
-          >
-            {site.instagram.label}
-          </a>
+          {/* No account yet: the label stays visible but is not a link. */}
+          {profileUrl ? (
+            <a
+              href={profileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline transition-colors duration-300 hover:text-brass"
+            >
+              {site.instagram.label}
+            </a>
+          ) : (
+            site.instagram.label
+          )}
         </h2>
         {posts.length ? (
           <p aria-hidden className="text-[0.72rem] font-medium tracking-[0.14em] text-muted">

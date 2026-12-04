@@ -41,6 +41,6 @@ export function getInstagramPosts(): InstagramPost[] {
       instagramSettings.urls[entry.slug] ??
       instagramSettings.urls[entry.label] ??
       entry.url ??
-      settings.instagramUrl,
+      (settings.instagramUrl || "https://www.instagram.com/"),
   }));
 }

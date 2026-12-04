@@ -47,17 +47,17 @@ export default function SiteHeader() {
           : "border-b border-transparent bg-transparent",
       ].join(" ")}
     >
-      <div className="shell flex h-(--header) items-center justify-between gap-6">
+      <div className="shell flex h-(--header) items-center justify-between gap-4 sm:gap-6">
         <a
           href="#top"
-          className="font-display text-[1.15rem] font-bold leading-none tracking-[-0.02em] whitespace-nowrap text-ink transition-colors duration-300 hover:text-brass sm:text-[1.5rem]"
+          className="font-display text-[1.05rem] font-bold leading-none tracking-[-0.02em] whitespace-nowrap text-ink transition-colors duration-300 hover:text-brass sm:text-[1.5rem]"
           aria-label={`${site.name} — back to top`}
         >
           {site.name}
         </a>
 
         <nav aria-label="Primary">
-          <ul className="flex items-center gap-3 sm:gap-7 lg:gap-9">
+          <ul className="flex items-center gap-2.5 sm:gap-7 lg:gap-9">
             {site.nav.map((item) => {
               const isActive = active === item.href;
               return (
@@ -65,7 +65,7 @@ export default function SiteHeader() {
                   <a
                     href={item.href}
                     aria-current={isActive ? "true" : undefined}
-                    className="group relative inline-flex items-center gap-1.5 py-2 text-[0.72rem] font-medium tracking-[0.01em] whitespace-nowrap text-muted transition-colors duration-300 hover:text-ink aria-[current]:text-ink sm:gap-2 sm:text-[0.85rem]"
+                    className="group relative inline-flex items-center gap-1.5 py-2 text-[0.68rem] font-medium tracking-[0.01em] whitespace-nowrap text-muted transition-colors duration-300 hover:text-ink aria-[current]:text-ink sm:gap-2 sm:text-[0.85rem]"
                   >
                     <span
                       aria-hidden

@@ -30,7 +30,7 @@ export default function HomePage() {
         name: site.name,
         url: settings.siteUrl,
         email: settings.email,
-        sameAs: [settings.instagramUrl],
+        sameAs: [settings.instagramUrl].filter(Boolean),
       },
       {
         "@type": "WebSite",
@@ -79,7 +79,7 @@ export default function HomePage() {
         <Contact email={settings.email} artwork={media("/media/artwork.webp")} />
       </main>
 
-      <SiteFooter email={settings.email} instagramUrl={settings.instagramUrl} />
+      <SiteFooter />
 
       <script
         type="application/ld+json"

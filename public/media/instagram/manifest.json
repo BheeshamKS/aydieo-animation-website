@@ -1,5 +1,13 @@
 [
   {
+    "slug": "airplane",
+    "label": "Airplane",
+    "image": "/media/instagram/airplane.webp",
+    "width": 1080,
+    "height": 901,
+    "url": null
+  },
+  {
     "slug": "bike",
     "label": "Bike",
     "image": "/media/instagram/bike.webp",
@@ -24,6 +32,14 @@
     "url": null
   },
   {
+    "slug": "creature-2",
+    "label": "Creature 2",
+    "image": "/media/instagram/creature-2.webp",
+    "width": 1080,
+    "height": 912,
+    "url": null
+  },
+  {
     "slug": "drifting-car",
     "label": "Drifting Car",
     "image": "/media/instagram/drifting-car.webp",
@@ -32,9 +48,17 @@
     "url": null
   },
   {
-    "slug": "lego-jeep",
-    "label": "Lego Jeep",
-    "image": "/media/instagram/lego-jeep.webp",
+    "slug": "hoonicorn-ken-block",
+    "label": "Hoonicorn Ken Block",
+    "image": "/media/instagram/hoonicorn-ken-block.webp",
+    "width": 1080,
+    "height": 675,
+    "url": null
+  },
+  {
+    "slug": "lego-jeep-artwork",
+    "label": "Lego Jeep Artwork",
+    "image": "/media/instagram/lego-jeep-artwork.webp",
     "width": 1080,
     "height": 675,
     "url": null

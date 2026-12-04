@@ -1,6 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import ProjectOverlay from "@/components/work/ProjectOverlay";
 import TileVideo from "@/components/work/TileVideo";
@@ -22,6 +24,10 @@ const PHONE_COLUMNS = 2;
 const DESKTOP_MIN_WIDTH = 900;
 const GAP_FALLBACK = 10;
 const EPSILON = 0.5;
+
+if (typeof window !== "undefined") {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 type Box = { width: number; gap: number; columns: number };
 
@@ -120,6 +126,18 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
   }, []);
 
   const layout = useMemo(() => (box ? pack(projects, box) : null), [projects, box]);
+
+  /**
+   * The field has no height until the first measurement lands, so every reveal
+   * below it cached its trigger positions against a page that is ~1800px too
+   * short — they fire early and reverse before the real section is on screen.
+   * Recalculate once the packed height is actually in the DOM (and on every
+   * later re-pack), so nothing below the grid can stay hidden.
+   */
+  useLayoutEffect(() => {
+    if (!layout) return;
+    ScrollTrigger.refresh();
+  }, [layout]);
 
   if (!projects.length) return null;
 

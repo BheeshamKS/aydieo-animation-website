@@ -81,6 +81,33 @@
     }
   },
   {
+    "slug": "drifting-car",
+    "title": "Drifting Car",
+    "source": "drifting car.mp4",
+    "duration": 8.34,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.7778,
+    "tile": {
+      "src": "/media/projects/drifting-car/tile.mp4",
+      "width": 1280,
+      "height": 720,
+      "bytes": 2680679
+    },
+    "full": {
+      "src": "/media/projects/drifting-car/full.mp4",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 8219374
+    },
+    "poster": {
+      "src": "/media/projects/drifting-car/poster.webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 27126
+    }
+  },
+  {
     "slug": "energy-drink",
     "title": "Energy Drink",
     "source": "energy drink 1_YT.mp4",
@@ -105,6 +132,33 @@
       "width": 720,
       "height": 1280,
       "bytes": 28954
+    }
+  },
+  {
+    "slug": "hoonicorn-ken-block",
+    "title": "Hoonicorn Ken Block",
+    "source": "Hoonicorn Ken Block.mp4",
+    "duration": 12.01,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.7778,
+    "tile": {
+      "src": "/media/projects/hoonicorn-ken-block/tile.mp4",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1392734
+    },
+    "full": {
+      "src": "/media/projects/hoonicorn-ken-block/full.mp4",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 4445533
+    },
+    "poster": {
+      "src": "/media/projects/hoonicorn-ken-block/poster.webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 32246
     }
   },
   {
@@ -294,6 +348,33 @@
       "width": 720,
       "height": 1280,
       "bytes": 24712
+    }
+  },
+  {
+    "slug": "walking-animation",
+    "title": "Walking Animation",
+    "source": "walking animation.mp4",
+    "duration": 5.0,
+    "width": 1920,
+    "height": 800,
+    "aspect": 2.4,
+    "tile": {
+      "src": "/media/projects/walking-animation/tile.mp4",
+      "width": 1280,
+      "height": 534,
+      "bytes": 761523
+    },
+    "full": {
+      "src": "/media/projects/walking-animation/full.mp4",
+      "width": 1920,
+      "height": 800,
+      "bytes": 2469149
+    },
+    "poster": {
+      "src": "/media/projects/walking-animation/poster.webp",
+      "width": 1280,
+      "height": 534,
+      "bytes": 28922
     }
   }
 ]
