@@ -150,7 +150,7 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
 
   return (
     <section id="work" aria-label={site.work.ariaLabel} className="relative bg-void pt-8 pb-20 sm:pt-10 sm:pb-28">
-      <div className="px-(--tile-gap)">
+      <div className="px-(--work-gutter)">
         <ul ref={field} className="mosaic-field" style={layout ? { height: layout.height } : undefined}>
           {placements.map(({ project, index, x, y, width, height }) => (
             <li

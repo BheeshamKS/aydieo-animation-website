@@ -6,8 +6,8 @@ const contact = site.contact;
 
 export default function Contact({ email, artwork }: { email: string; artwork: string }) {
   return (
-    <section id="contact" className="relative isolate overflow-clip border-t border-line-soft">
-      <StickyArtwork src={artwork} />
+    <section id="contact" className="relative isolate overflow-clip">
+      <StickyArtwork src={artwork} bubbles />
 
       {/* Pulled up over the sticky plate: the artwork holds still while this
           block — the only thing that moves — scrolls across it. */}

@@ -5,7 +5,7 @@ const services = site.services;
 
 export default function Services() {
   return (
-    <section id="services" className="relative border-t border-line-soft py-24 sm:py-32 lg:py-40">
+    <section id="services" className="relative py-24 sm:py-32 lg:py-40">
       <div className="shell">
         <Reveal>
           <p className="text-[0.72rem] font-medium tracking-[0.18em] text-brass">{services.label}</p>

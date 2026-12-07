@@ -1,3 +1,4 @@
+import NeonBackdrop from "@/components/NeonBackdrop";
 import Counter from "@/components/motion/Counter";
 import Reveal from "@/components/motion/Reveal";
 import { site } from "@/content/site";
@@ -6,7 +7,8 @@ const about = site.about;
 
 export default function About() {
   return (
-    <section id="about" className="relative border-t border-line-soft py-24 sm:py-32 lg:py-40">
+    <section id="about" className="relative isolate py-24 sm:py-32 lg:py-40">
+      <NeonBackdrop tone="violet" />
       <div className="shell">
         <Reveal clip>
           <h2 className="display-lg max-w-[13ch] text-ink">{about.headline}</h2>
