@@ -407,195 +407,159 @@
   }
 
   /* Neon section backgrounds -------------------------------------------------
-     A deep tinted wash plus soft glowing circles, all CSS. The tint fades to
-     transparent at both edges, so a neon section melts into the black ones
-     instead of meeting them with a hard line. Bubbles are radial gradients (no
-     blur filter) moving on the compositor only. */
+     A deep tinted wash plus soft glowing light, all CSS. Each bloom is a radial
+     gradient that is brightest at its centre and fades to nothing at the rim,
+     then screened over the tint so overlapping light adds up instead of
+     covering up. A fine grain kills banding, and the whole backdrop is masked
+     top and bottom so it melts into the neighbouring black sections. */
   .neon-backdrop {
     position: absolute;
     inset: 0;
     z-index: -1;
     overflow: hidden;
     pointer-events: none;
+    --nbo: 1;
+    --neon-fade: 8%;
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 var(--neon-fade),
+      #000 calc(100% - var(--neon-fade)),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 var(--neon-fade),
+      #000 calc(100% - var(--neon-fade)),
+      transparent 100%
+    );
   }
 
   .neon-backdrop--overlay {
     z-index: 1;
+    --nbo: 0.45;
+    --neon-fade: 14%;
   }
 
   .neon-tint,
-  .neon-bubbles {
+  .neon-bubbles,
+  .neon-veil,
+  .neon-grain {
     position: absolute;
     inset: 0;
   }
 
   .neon-tint {
     background:
-      radial-gradient(110% 90% at 18% 12%, var(--neon-glow-1) 0%, transparent 58%),
-      radial-gradient(100% 100% at 84% 78%, var(--neon-glow-2) 0%, transparent 62%),
+      radial-gradient(115% 85% at 16% 10%, var(--neon-glow-1) 0%, transparent 58%),
+      radial-gradient(105% 95% at 86% 82%, var(--neon-glow-2) 0%, transparent 62%),
       linear-gradient(
         to bottom,
         transparent 0%,
-        var(--neon-base) 20%,
-        var(--neon-base) 80%,
+        var(--neon-base) 24%,
+        var(--neon-base) 76%,
         transparent 100%
       );
   }
 
-  .neon-bubbles {
-    -webkit-mask-image: linear-gradient(
-      to bottom,
-      transparent 0%,
-      #000 16%,
-      #000 84%,
-      transparent 100%
-    );
-    mask-image: linear-gradient(
-      to bottom,
-      transparent 0%,
-      #000 16%,
-      #000 84%,
-      transparent 100%
-    );
-  }
-
+  /* Brightest in the middle, gone by the rim: no outline, no dark centre. */
   .neon-bubble {
     position: absolute;
+    left: var(--nb-left, 50%);
+    top: var(--nb-top, 50%);
+    width: var(--nb-size, 30vmin);
+    height: var(--nb-size, 30vmin);
+    margin-left: calc(var(--nb-size, 30vmin) / -2);
+    margin-top: calc(var(--nb-size, 30vmin) / -2);
     border-radius: 50%;
     background: radial-gradient(
-      circle at 40% 36%,
-      rgba(255, 255, 255, 0.14) 0%,
-      var(--neon-1) 34%,
-      transparent 72%
+      circle,
+      rgb(var(--nb-c) / 1) 0%,
+      rgb(var(--nb-c) / 0.72) 8%,
+      rgb(var(--nb-c) / 0.44) 20%,
+      rgb(var(--nb-c) / 0.24) 34%,
+      rgb(var(--nb-c) / 0.12) 50%,
+      rgb(var(--nb-c) / 0.05) 68%,
+      rgb(var(--nb-c) / 0.015) 85%,
+      transparent 100%
     );
-    opacity: 0.6;
-    animation: neon-drift var(--dr-dur, 32s) ease-in-out var(--dr-delay, 0s) infinite alternate;
-    will-change: transform;
+    filter: blur(var(--nb-blur, 0px));
+    mix-blend-mode: screen;
+    opacity: calc(var(--nb-o, 0.5) * var(--nbo, 1));
+    animation: neon-drift var(--nb-dur, 32s) ease-in-out var(--nb-delay, 0s) infinite alternate;
   }
 
-  .neon-bubble:nth-child(even) {
-    background: radial-gradient(
-      circle at 58% 42%,
-      rgba(255, 255, 255, 0.12) 0%,
-      var(--neon-2) 36%,
-      transparent 74%
-    );
-  }
-
-  .neon-bubble:nth-child(1) {
-    width: 38vmin;
-    height: 38vmin;
-    left: -8%;
-    top: 4%;
-    --dr-dur: 34s;
-    --dr-x: 7vmin;
-    --dr-y: 5vmin;
-    --dr-scale: 1.1;
-  }
-  .neon-bubble:nth-child(2) {
-    width: 26vmin;
-    height: 26vmin;
-    left: 62%;
-    top: 12%;
-    --dr-dur: 29s;
-    --dr-delay: -6s;
-    --dr-x: -6vmin;
-    --dr-y: 8vmin;
-    --dr-scale: 0.92;
-  }
-  .neon-bubble:nth-child(3) {
-    width: 46vmin;
-    height: 46vmin;
-    left: 30%;
-    top: 46%;
-    --dr-dur: 42s;
-    --dr-delay: -14s;
-    --dr-x: 5vmin;
-    --dr-y: -7vmin;
-    --dr-scale: 1.06;
-  }
-  .neon-bubble:nth-child(4) {
-    width: 20vmin;
-    height: 20vmin;
-    left: 8%;
-    top: 68%;
-    --dr-dur: 26s;
-    --dr-delay: -4s;
-    --dr-x: 9vmin;
-    --dr-y: -5vmin;
-    --dr-scale: 1.14;
-  }
-  .neon-bubble:nth-child(5) {
-    width: 30vmin;
-    height: 30vmin;
-    left: 76%;
-    top: 62%;
-    --dr-dur: 37s;
-    --dr-delay: -18s;
-    --dr-x: -8vmin;
-    --dr-y: -6vmin;
-    --dr-scale: 0.94;
-  }
-  .neon-bubble:nth-child(6) {
-    width: 16vmin;
-    height: 16vmin;
-    left: 50%;
-    top: 84%;
-    --dr-dur: 24s;
-    --dr-delay: -9s;
-    --dr-x: -4vmin;
-    --dr-y: -9vmin;
-    --dr-scale: 1.18;
-  }
-
+  /* Very slow drift, a hair of growth and a dimming breath. */
   @keyframes neon-drift {
     from {
       transform: translate3d(0, 0, 0) scale(1);
+      opacity: calc(var(--nb-o, 0.5) * var(--nbo, 1));
     }
     to {
-      transform: translate3d(var(--dr-x, 4vmin), var(--dr-y, -4vmin), 0) scale(var(--dr-scale, 1.08));
+      transform: translate3d(var(--nb-dx, 4vmin), var(--nb-dy, -4vmin), 0)
+        scale(var(--nb-scale, 1.08));
+      opacity: calc(var(--nb-o, 0.5) * var(--nbo, 1) * 0.7);
     }
+  }
+
+  /* Soft dark falloff behind the middle of the section, where body text sits. */
+  .neon-veil {
+    background:
+      radial-gradient(
+        56% 46% at 50% 54%,
+        rgba(5, 5, 5, 0.4) 0%,
+        rgba(5, 5, 5, 0.18) 54%,
+        transparent 78%
+      ),
+      linear-gradient(
+        to bottom,
+        transparent 8%,
+        rgba(5, 5, 5, 0.14) 30%,
+        rgba(5, 5, 5, 0.18) 72%,
+        transparent 94%
+      );
+  }
+
+  /* Fine film grain: removes banding in the wide gradients. */
+  .neon-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+    opacity: 0.06;
+    mix-blend-mode: overlay;
   }
 
   .neon-backdrop[data-tone="violet"] {
-    --neon-base: rgba(30, 10, 48, 0.55);
-    --neon-glow-1: rgba(138, 63, 252, 0.22);
-    --neon-glow-2: rgba(255, 54, 165, 0.15);
-    --neon-1: rgba(158, 91, 255, 0.5);
-    --neon-2: rgba(255, 83, 176, 0.42);
+    --neon-base: rgba(26, 8, 46, 0.6);
+    --neon-glow-1: rgba(124, 58, 237, 0.18);
+    --neon-glow-2: rgba(255, 46, 168, 0.13);
   }
 
   .neon-backdrop[data-tone="teal"] {
-    --neon-base: rgba(6, 34, 38, 0.55);
-    --neon-glow-1: rgba(24, 211, 196, 0.18);
-    --neon-glow-2: rgba(38, 148, 255, 0.14);
-    --neon-1: rgba(37, 224, 208, 0.44);
-    --neon-2: rgba(56, 160, 255, 0.4);
+    --neon-base: rgba(5, 30, 34, 0.6);
+    --neon-glow-1: rgba(20, 210, 195, 0.15);
+    --neon-glow-2: rgba(45, 130, 255, 0.12);
   }
 
   .neon-backdrop[data-tone="blue"] {
-    --neon-base: rgba(8, 18, 46, 0.5);
-    --neon-glow-1: rgba(64, 114, 255, 0.2);
-    --neon-glow-2: rgba(120, 82, 255, 0.16);
-    --neon-1: rgba(88, 134, 255, 0.42);
-    --neon-2: rgba(126, 96, 255, 0.36);
+    --neon-base: rgba(7, 16, 42, 0.58);
+    --neon-glow-1: rgba(60, 108, 255, 0.17);
+    --neon-glow-2: rgba(130, 78, 255, 0.13);
   }
 
-  /* The contact overlay must never hide the artwork: just a whisper of glow. */
-  .neon-backdrop--overlay .neon-tint {
-    opacity: 0.4;
-  }
-  .neon-backdrop--overlay .neon-bubbles {
-    opacity: 0.55;
+  /* The contact overlay must never hide the artwork: a whisper of glow, and no
+     veil over the plate. */
+  .neon-backdrop--overlay .neon-veil {
+    display: none;
   }
 
   @media (width < 40rem) {
-    /* Fewer drifting pieces on phones; the tint alone carries the mood. */
-    .neon-bubble:nth-child(n + 5) {
+    /* Fewer, softer blooms on phones, and no heavy blur layers. */
+    .neon-bubble--sm-hide {
       display: none;
     }
     .neon-bubble {
-      opacity: 0.5;
+      filter: blur(calc(var(--nb-blur, 0px) * 0.55));
     }
   }
 
